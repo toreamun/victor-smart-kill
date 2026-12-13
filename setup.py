@@ -28,7 +28,7 @@ setuptools.setup(
     ],
     python_requires=">=3.9",
     install_requires=[
-        "httpx~=0.20",
+        "httpx~=0.28",
         "marshmallow~=3.18",
         "marshmallow-dataclass~=8.7",
     ],
