@@ -6,7 +6,7 @@ with open("README.md", "r") as fh:
 
 setuptools.setup(
     name="victor_smart_kill",
-    version="1.1.2",
+    version="1.1.3",
     author="Tore Amundsen",
     author_email="tore@amundsen.org",
     description="A simple unofficial async Python wrapper for Victor Smart-Kill API.",
@@ -26,10 +26,10 @@ setuptools.setup(
         "License :: OSI Approved :: MIT License",
         "Operating System :: OS Independent",
     ],
-    python_requires=">=3.6",
+    python_requires=">=3.9",
     install_requires=[
         "httpx~=0.20",
-        "marshmallow~=3.8",
-        "marshmallow-dataclass[enum,union]~=8.1",
+        "marshmallow~=3.18",
+        "marshmallow-dataclass~=8.7",
     ],
 )

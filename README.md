@@ -5,6 +5,8 @@ Status and history of Victor Smart-Kill WI-FI electronic mouse and rat traps fro
 [![License][license-shield]](LICENSE)
 [![BuyMeCoffee][buymecoffeebadge]][buymecoffee]
 
+> **End of life:** Victor has announced that the Smart-Kill cloud service ends at the start of 2027 (see [toreamun/victorsmartkill-homeassistant#72](https://github.com/toreamun/victorsmartkill-homeassistant/issues/72)). This library is a client for that cloud and will stop working when it shuts down. It will not be developed further.
+
 ## Getting started
 
 This example gets a list of trap information and trap history for the first trap:
