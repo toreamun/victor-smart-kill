@@ -1,6 +1,6 @@
 httpx~=0.20
-marshmallow~=3.8
-marshmallow-dataclass[enum,union]~=8.1
+marshmallow~=3.18
+marshmallow-dataclass~=8.7
 pydocstyle
 python-dateutil
 flake8
